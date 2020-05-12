@@ -1,0 +1,1 @@
+Go back to the [index page](https://github.com/alissonperes/mv_simple_react_calculator/wiki/Math-Magicians-Calculator-APP)
