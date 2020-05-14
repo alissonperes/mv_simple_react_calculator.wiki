@@ -3,8 +3,8 @@
 
 ***
 
-- Deleted unnecessary files and asset
-- Added prop-types using npm for typechecking props.
-- Added big.js using npm.
-- Created a Heroku app ([magicians-calculator](https://magicians-calculator.herokuapp.com/))
-- Deployed to Heroku
+- Delete unnecessary files and assets.
+- Added `prop-types` using `npm` for typechecking props.
+- Added `big.js` using `npm`.
+- Created a Heroku app ([magicians-calculator](https://magicians-calculator.herokuapp.com/)).
+- Deployed to Heroku.
